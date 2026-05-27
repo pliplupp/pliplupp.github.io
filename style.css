@@ -1,5 +1,6 @@
 body{
   background-color: lightblue;
+  font-family: sans-serif;
 }
 
 .namestuff{
@@ -8,6 +9,8 @@ body{
   border-radius: 5px;
   float: center;
   align-self: center;
-  align-content: left;
+  align-content: center;
+  flex-direction: column;
+  text-align: left;
 }
 
