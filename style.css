@@ -2,3 +2,10 @@ body{
   background-color: lightblue;
 }
 
+.namestuff{
+  display: flex;
+  float: center;
+  align-self: center;
+  align-content: left;
+}
+
