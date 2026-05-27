@@ -4,6 +4,8 @@ body{
 
 .namestuff{
   display: flex;
+  background-color: white;
+  border: 5px;
   float: center;
   align-self: center;
   align-content: left;
