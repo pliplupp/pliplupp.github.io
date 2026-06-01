@@ -1,9 +1,10 @@
-body{
+/* Background color and font */
+body{     
   background-color: lightblue;
   font-family: sans-serif;
 }
-
-.namestuff{
+/* Titles for pages */
+.title{
   display: flex;
   background-color: white;
   border-radius: 5px;
@@ -13,9 +14,8 @@ body{
   flex-direction: column;
   text-align: left;
   padding: 5px;
-
 }
-
+/* Menu Bar at the top of every page */
 .menubar{
   position: sticky;
   display: flex;
@@ -27,20 +27,35 @@ body{
   padding:10px;
   align-items: center;
 }
-
+/* Links on menu bar */
 .menubar > a{
   color: black;
   text-decoration: none;
   padding: 4px;
+  margin-right: 10px
 }
-
+/* "pliplupp" text on menu bar */
 .name{
-  margin-right: 20px
+  margin-right: 20px;
+  padding-right: 20px;
 }
-
+/* Menu bar links when hovered over */
 .menubar > a:hover{
   color: blue;
   text-decoration: underline;
+}
+/* For c.html, "card" that takes up entire page */
+.content-fullpage{
+  margin-top: 5px;
+  display: flex;
+  background-color: white;
+  border-radius: 5px;
+  float: center;
+  align-self: center;
+  align-content: center;
+  flex-direction: column;
+  text-align: left;
+  padding: 5px;
 }
 
 
