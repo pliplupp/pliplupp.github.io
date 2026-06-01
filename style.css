@@ -23,7 +23,7 @@ body{
   z-index: 9999;
   background: rgb(63, 201, 255);
   border-radius: 7px;
-  margin-bottom:5px;
+  margin-bottom: 5px;
   padding:10px;
   align-items: center;
 }
@@ -44,7 +44,7 @@ body{
   color: blue;
   text-decoration: underline;
 }
-/* For c.html, "card" that takes up entire page */
+/* "card" that takes up entire page */
 .content-fullpage{
   margin-top: 5px;
   display: flex;
