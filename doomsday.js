@@ -3,7 +3,7 @@ const clockHours = document.getElementById("hours");
 const clockMinutes = document.getElementById("minutes");
 const clockSeconds = document.getElementById("seconds");
 
-var doomsday = new Date(Date.UTC(2026, 11, 26, 3, 0, 0));
+var doomsday = new Date(Date.UTC(2026, 11, 26, 4, 0, 0));
 var curDate;
 var curHours;
 var curMinutes;
