@@ -13,7 +13,6 @@ body{
   align-content: center;
   flex-direction: column;
   text-align: left;
-  padding: 5px;
 }
 /* Menu Bar at the top of every page */
 .menubar{
@@ -28,14 +27,16 @@ body{
   align-items: center;
 }
 /* Links on menu bar */
-.menubar > a{
+.menubar > a {
   color: black;
   text-decoration: none;
   padding: 4px;
   margin-right: 10px
 }
 /* "pliplupp" text on menu bar */
-.name{
+.name {
+  text-decoration: none;
+  padding: 4px;
   margin-right: 20px;
   padding-right: 20px;
 }
@@ -55,45 +56,32 @@ body{
   align-content: center;
   flex-direction: column;
   text-align: left;
-  padding: 5px;
 }
-/* Doomsday Clock */
-.doomHtml {
-  min-height: 100%;
-  position: relative;
-}
-.doomBody {
-  background-color:black;
-  font-family: sans-serif;
-  height: 100%;
-}
-.clock {
-  display: flex;
-  flex-direction: row;
-  float: center;
-  justify-content: center;
-  align-self: center;
-  position: absolute;
-  top:0;
-  bottom:0;
-  left:0;
-  right:0;
-  overflow:hidden;
-}
-.clockNumber {
+
+body > div{
+  margin-top: 5px;
   display: flex;
   background-color: white;
-  font-size: 84px;
-  text-align: center;
+  border-radius: 5px;
   float: center;
   align-self: center;
+  align-content: center;
+  flex-direction: column;
+  text-align: left;
+  padding: 20px;
 }
-.clockSeparator {
-  color: white;
-  text-align: center;
-  font-size: 84px;
-  align-self: center;
+
+.buttoncontainer {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-content: center;
+  gap: 10px;
 }
+
+
+
+
 
 
 
